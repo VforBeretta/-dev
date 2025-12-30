@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanal Portföy | Hakkımda</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .profile-img {
+            width: auto;
+            height: auto;
+            background: #222;
+            /* Placeholder color */
+            object-fit: cover;
+            border: 1px solid var(--accent-color);
+            position: relative;
+        }
+
+        .profile-placeholder {
+            width: auto;
+            height: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1a1a1a;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">SANAL.</div>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="about.html">Hakkımda</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="gallery.html">Galeri</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-grid">
+            <div class="about-text">
+                <h1>Hakkımda</h1>
+                <h3 style="color: var(--accent-color);">Ethical Hacker & Professional Rugby Player</h3>
+                <br>
+                <p style="color: #ccc; margin-bottom: 20px;">
+                    Merhaba! Dijital sistemlerin güvenliğini sağlamak ve güvenlik açıklarını kötü niyetli kişilerden
+                    önce tespit etmek benim tutkum.
+                    Siber güvenlik alanında derinlemesine bilgi sahibiyim ve sürekli gelişen tehdit dünyasına karşı
+                    proaktif çözümler üretiyorum.
+                </p>
+                <p style="color: #ccc; margin-bottom: 20px;">
+                    Sızma testleri (Penetration Testing), ağ güvenliği ve zararlı yazılım analizi konularında
+                    uzmanlaşmaktayım.
+                    Amacım, teknolojiyi herkes için daha güvenli hale getirmek.
+                </p>
+                <a href="contact.html" class="btn">İletişime Geç</a>
+            </div>
+            <div class="about-image">
+                <img src="images/profile.jpg" alt="Profile Photo" class="profile-img">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sanal Portföy. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanal Portföy | Galeri</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            height: 250px;
+            background: #222;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            border: 1px solid #333;
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+
+        .gallery-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #111, #222);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #444;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(64, 224, 208, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .overlay i {
+            font-size: 2rem;
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">SANAL.</div>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="about.html">Hakkımda</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="gallery.html">Galeri</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Galeri</h1>
+        <p style="color: #aaa; margin-bottom: 40px;">Sızma testleri, CTF başarıları ve güvenlik araştırmalarım.</p>
+
+        <div class="gallery-grid">
+            <!-- Interleaved Cyber and Rugby Images -->
+            <div class="gallery-item">
+                <img src="images/cyber_1.png" alt="Cybersecurity Code"
+                    style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/rugby_1.png" alt="Rugby Action" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/cyber_2.png" alt="Hacker" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/rugby_2.png" alt="Rugby Scrum" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/cyber_3.png" alt="Network Security"
+                    style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/rugby_3.png" alt="Rugby Ball" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sanal Portföy. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

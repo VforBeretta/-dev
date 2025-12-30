@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanal Portföy | CV</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .timeline-item {
+            border-left: 2px solid var(--accent-color);
+            padding-left: 20px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 5px;
+            width: 10px;
+            height: 10px;
+            background: var(--accent-color);
+            border-radius: 50%;
+        }
+
+        .date {
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--card-bg);
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #222;
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">SANAL.</div>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="about.html">Hakkımda</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="gallery.html">Galeri</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Özgeçmiş</h1>
+            <p style="color: #aaa; max-width: 700px;">Profesyonel deneyimim ve eğitim geçmişim.</p>
+        </section>
+
+        <section>
+            <h2>Deneyim</h2>
+            <br>
+
+        </section>
+
+        <section>
+            <h2>Beceriler</h2>
+            <br>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-terminal fa-2x" style="margin-bottom: 15px; color: #e34c26;"></i>
+                    <h4>Kali Linux</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-network-wired fa-2x" style="margin-bottom: 15px; color: #264de4;"></i>
+                    <h4>Network Security</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python fa-2x" style="margin-bottom: 15px; color: #f0db4f;"></i>
+                    <h4>Python & Bash</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-bug fa-2x" style="margin-bottom: 15px; color: #61dbfb;"></i>
+                    <h4>Metasploit</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-shield-alt fa-2x" style="margin-bottom: 15px; color: #f24e1e;"></i>
+                    <h4>Burp Suite</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sanal Portföy. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
